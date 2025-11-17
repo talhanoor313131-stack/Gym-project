@@ -1,0 +1,822 @@
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+#front-page {
+    width: 100%;
+    height: 900px;
+    /* border: 2px solid black; */
+    background-image: url(/Images/hero-1.jpg);
+    position: absolute;
+}
+
+.logo {
+    width: 200px;
+    height: 50px;
+    /* border: 2px solid red; */
+    margin-top: 40px;
+    display: inline-block;
+    vertical-align: top;
+    background-image: url(/Images/logo.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.bar {
+    width: 600px;
+    height: 50px;
+    /* border: 2px solid red; */
+    margin-top: 40px;
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 350px;
+}
+
+.icon {
+    width: 300px;
+    height: 50px;
+    /* border: 2px solid red; */
+    margin-top: 40px;
+    display: inline-block;
+    vertical-align: top;
+
+}
+
+li {
+    margin-top: 15px;
+    display: inline-block;
+    vertical-align: top;
+    padding-left: 50px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: orangered;
+    transform-origin: 0.5;
+}
+
+.fa-solid {
+    color: white;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.frontpagedullbg {
+    width: 100%;
+    height: 900px;
+    /* border: 2px solid black; */
+    background-color: rgba(0, 0, 0, 0.41);
+    position: relative;
+    z-index: 1;
+}
+
+.frontpagewords {
+    width: 300px;
+    height: 100px;
+    /* border: 2px solid rgb(196, 21, 21); */
+    color: white;
+    margin-top: 250px;
+    margin-left: 900px;
+}
+
+.frontpagepara1 {
+    font-size: large;
+}
+
+.frontpageh1 {
+    padding-top: 10px;
+    font-size: xx-large;
+}
+
+b {
+    color: orangered;
+}
+
+.butn1 {
+    width: 150px;
+    height: 50px;
+    background-color: orangered;
+    color: white;
+    font-size: large;
+    margin-top: 30px;
+    margin-left: 900px;
+    border: 2px solid orangered;
+}
+
+/* front-page-Done */
+#second-page {
+    width: 1519px;
+    height: 500px;
+    border: 1px solid black;
+    background-color: black;
+}
+
+.second-page-para1 {
+    width: 400px;
+    height: 20px;
+    /* border: 2px solid orangered; */
+    margin-top: 50px;
+    margin-left: 500px;
+    color: orangered;
+    text-align: center;
+}
+
+.second-page-h1 {
+    width: 800px;
+    height: 50px;
+    /* border: 2px solid orangered; */
+    margin-left: 300px;
+    color: white;
+    text-align: center;
+}
+
+#main-container1 {
+    width: 100%;
+    height: 370px;
+    /* border: 2px solid orangered; */
+}
+
+.card1 {
+    width: 300px;
+    height: 350px;
+    /* border: 2px solid orangered; */
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 10px;
+    margin-left: 60px;
+}
+
+.innercard1 {
+    width: 100%;
+    height: 45%;
+    /* border: 2px solid orangered; */
+}
+
+.second-page-head1 {
+    color: white;
+    text-align: center;
+}
+
+.second-page-para2 {
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Second-page-Done */
+#third-page {
+    width: 1519px;
+    height: 1000px;
+    border: 1px solid black;
+    background-color: rgba(0, 0, 0, 0.792);
+}
+
+.third-page-para {
+    width: 250px;
+    height: 30px;
+    /* border: 2px solid rgb(196, 7, 7); */
+    text-align: center;
+    margin-top: 50px;
+    margin-left: 600px;
+    color: orangered;
+}
+
+.third-page-h1 {
+    width: 500px;
+    height: 50px;
+    /* border: 2px solid black; */
+    margin-left: 480px;
+    text-align: center;
+    color: white;
+}
+
+.main-container2 {
+    width: 800px;
+    height: 400px;
+    /* border: 2px solid black; */
+    margin-top: 50px;
+    margin-left: 300px;
+}
+
+.card2 {
+    width: 250px;
+    height: 350px;
+    /* border: 2px solid black; */
+    margin-top: 20px;
+    margin-left: 10px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.innercard2 {
+    width: 100%;
+    height: 70%;
+    /* border: 2px solid black; */
+    background-image: url(/Images/class-1.jpg);
+    background-repeat: no-repeat;
+    background-size: 100 100%;
+}
+
+.innercard3 {
+    width: 100%;
+    height: 70%;
+    /* border: 2px solid black; */
+    background-image: url(/Images/class-2.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.innercard4 {
+    width: 100%;
+    height: 70%;
+    /* border: 2px solid black; */
+    background-image: url(/Images/class-3.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+
+}
+
+.card2para {
+    color: orangered;
+    background-color: black;
+    padding: 10px;
+}
+
+.card2h1 {
+    font-size: large;
+    color: white;
+    background-color: black;
+    margin-top: 5px;
+    margin-left: 10px;
+}
+
+.card2remain {
+    width: 100%;
+    height: 30%;
+    background-color: black;
+}
+
+.main-container3 {
+    width: 800px;
+    height: 400px;
+    /* border: 2px solid black; */
+    margin-left: 300px;
+}
+
+.card3 {
+    width: 380px;
+    height: 400px;
+    /* border: 2px solid black; */
+    /* margin-top: 20px; */
+    /* margin-left: 20px; */
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 10px;
+}
+
+.innercard5 {
+    width: 100%;
+    height: 70%;
+    /* border: 2px solid black; */
+    background-image: url(/Images/class-4.jpg);
+    background-size: 100% 100%;
+}
+
+.innercard6 {
+    width: 100%;
+    height: 70%;
+    /* border: 2px solid black; */
+    background-image: url(/Images/class-5.jpg);
+    background-size: 100% 100%;
+}
+
+.card3space {
+    width: 100%;
+    height: 30%;
+    /* border: 2px solid black; */
+    background-color: black;
+}
+
+.card3para {
+    color: orangered;
+    background-color: black;
+    margin-left: 10px;
+
+}
+
+.card3h1 {
+    background-color: black;
+    color: white;
+    margin-top: 5px;
+    margin-left: 10px;
+    font-size: large;
+}
+
+/* third-page-Done */
+#forthpage-container {
+    width: 1519px;
+    height: 450px;
+    border: 1px solid black;
+    background-image: url(/Images/banner-bg.jpg);
+    background-size: 100% 100%;
+}
+
+.forthpageh1 {
+    margin-top: 200PX;
+    color: white;
+    font-size: x-large;
+    margin-left: 450px;
+}
+
+.forthpagepara {
+    color: white;
+    margin-left: 520px;
+    margin-top: 10px;
+}
+
+.p4butn1 {
+    width: 150px;
+    height: 40px;
+    color: white;
+    font-size: medium;
+    margin-top: 25px;
+    margin-left: 630px;
+    border: 2px solid orangered;
+    text-align: center;
+    padding-top: 20px;
+}
+
+/* Forth-page-Done */
+#fifthpage-container {
+    width: 1519px;
+    height: 700px;
+    border: 1px solid black;
+    background-color: black;
+}
+
+.fifthpagepara {
+    color: orangered;
+    margin-top: 50px;
+    margin-left: 660px;
+}
+
+.fifthpagehead {
+    color: white;
+    margin-left: 540px;
+    font-size: x-large;
+    margin-top: 20px;
+}
+
+#fifthpage-container2 {
+    width: 1000px;
+    height: 500px;
+    /* border: 2px solid white; */
+    margin-top: 50px;
+    margin-left: 250px;
+}
+
+.fifthpagecard1 {
+    width: 300px;
+    height: 450px;
+    /* border: 2px solid white; */
+    margin-top: 20px;
+    margin-left: 20px;
+    display: inline-block;
+    vertical-align: top;
+
+}
+
+/* .fifthpagecard1:hover{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border-color: white;
+}
+.fifthpagecard1:hover,
+.dollar:hover,
+.single:hover,
+.fifthpagepara1:hover{
+    color: black;
+} */
+.fifthpage-butn:hover {
+    color: orangered;
+    transition-duration: 0.5s;
+}
+
+.fifthpagecard2 {
+    width: 300px;
+    height: 450px;
+    /* border: 2px solid white; */
+    margin-top: 20px;
+    margin-left: 20px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.fifthpagecard3 {
+    width: 300px;
+    height: 450px;
+    /* border: 2px solid white; */
+    margin-top: 20px;
+    margin-left: 20px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.fifthpagecard1para {
+    color: white;
+    margin-top: 10px;
+    /* margin-left: 70px; */
+    font-size: x-large;
+    text-align: center;
+}
+
+.dollar {
+    color: orangered;
+    font-size: xxx-large;
+    margin: 10px;
+    text-align: center;
+}
+
+.single {
+    text-align: center;
+    color: white;
+}
+
+.fifthpagepara1 {
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+}
+
+.fifthpage-butn {
+    text-align: center;
+    margin-top: 30px;
+    /* margin-left: 100px; */
+    width: 250px;
+    height: 35px;
+    margin-left: 30px;
+    background-color: gray;
+    color: white;
+}
+
+/* fifth-page-done */
+#pagesixcontainer {
+    width: 100%;
+    height: 800px;
+    /* border: 2px solid black; */
+    background-color: black;
+}
+
+.pagesiximg1 {
+    width: 46%;
+    height: 350px;
+    /* border: 2px solid white; */
+    display: inline-block;
+    vertical-align: top;
+    background-image: url(/Images/gallery-1.jpg);
+    background-size: 100% 100%;
+}
+
+.pagesiximg2 {
+    width: 27%;
+    height: 350px;
+    /* border: 2px solid white; */
+    display: inline-block;
+    vertical-align: top;
+    background-image: url(/Images/gallery-2.jpg);
+    background-size: 100% 100%;
+}
+
+.pagesiximg3 {
+    width: 26%;
+    height: 350px;
+    /* border: 2px solid white; */
+    display: inline-block;
+    vertical-align: top;
+    background-image: url(/Images/gallery-3.jpg);
+    background-size: 100% 100%;
+}
+
+.pagesiximg4 {
+    width: 26%;
+    height: 445px;
+    /* border: 2px solid white; */
+    display: inline-block;
+    vertical-align: top;
+    background-image: url(/Images/gallery-4.jpg);
+    background-size: 100% 100%;
+}
+
+.pagesiximg5 {
+
+    width: 26%;
+    height: 445px;
+    /* border: 2px solid white; */
+    display: inline-block;
+    vertical-align: top;
+    background-image: url(/Images/gallery-5.jpg);
+    background-size: 100% 100%;
+}
+
+.pagesiximg6 {
+    width: 47%;
+    height: 445px;
+    /* border: 2px solid white; */
+    display: inline-block;
+    vertical-align: top;
+    background-image: url(/Images/gallery-6.jpg);
+    background-size: 100% 100%;
+}
+
+/* sixth-page-done */
+#seventh-page-container {
+    width: 1519px;
+    height: 700px;
+    border: 1px solid black;
+    background-color: black;
+}
+
+.seventhpagepara {
+    color: orangered;
+    margin-top: 30px;
+    margin-left: 150px;
+}
+
+.seventhpagebutn {
+    color: white;
+    width: 200px;
+    height: 40px;
+    border: 2px solid orangered;
+    display: inline-block;
+    vertical-align: center;
+    margin-left: 580px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.seventhpageh1 {
+    color: white;
+    font-size: xx-large;
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 10px;
+    margin-left: 150px;
+}
+
+.page-seven-mimi-container {
+    width: 800px;
+    height: 600px;
+    /* border: 2px solid white; */
+}
+
+.seventh-page-img1 {
+    width: 350px;
+    height: 430px;
+    /* border: 2px solid white; */
+    margin-top: 50px;
+    margin-left: 160px;
+    display: inline-block;
+    vertical-align: top;
+    background-image: url(/Images/team-3.jpg);
+    background-size: 100% 100%;
+}
+
+.seventh-page-img2 {
+    width: 350px;
+    height: 430px;
+    /* border: 2px solid white; */
+    margin-top: 50px;
+    margin-left: 20px;
+    display: inline-block;
+    vertical-align: top;
+    background-image: url(/Images/team-4.jpg);
+    background-size: 100% 100%;
+}
+
+.seventh-page-img3 {
+    width: 350px;
+    height: 430px;
+    /* border: 2px solid white; */
+    margin-top: 50px;
+    margin-left: 20px;
+    display: inline-block;
+    vertical-align: top;
+    background-image: url(/Images/team-5.jpg);
+    background-size: 100% 100%;
+}
+
+/* seventh-page-done */
+#main-container-7 {
+    width: 100%;
+    height: 280px;
+    background-color: #1f1e1e;
+
+}
+
+#fa-light-fa-location-dot {
+
+    font-size: 27px;
+
+    margin-left: 16px;
+    margin-top: 17px;
+
+    color: #fff;
+
+}
+
+#fa-regular-fa-mobile {
+    font-size: 35px;
+    margin-left: 10px;
+    margin-top: 16px;
+
+    color: #fff;
+
+
+}
+
+#fa-regular-fa-envelope {
+    font-size: 35px;
+    margin-left: 10px;
+    margin-top: 16px;
+
+    color: #fff;
+
+}
+
+.econ {
+    display: inline-block;
+    width: 65px;
+    height: 65px;
+
+    background-color: #f36100;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+
+
+.span1 {
+    display: inline-block;
+    color: #fff;
+    letter-spacing: .1px;
+    font-family: 'muli', serif;
+    font-size: 18px;
+
+}
+
+.span2 {
+    display: inline-block;
+    color: #fff;
+    font-family: 'muli', serif;
+    font-size: 17px;
+}
+
+.span3 {
+    display: inline-block;
+    font-size: 20px;
+
+    color: #fff;
+    font-family: 'muli', serif;
+}
+
+.loc {
+    width: fit-content;
+    height: 40px;
+    margin-bottom: 30px;
+    display: inline-block;
+    margin-left: 70px;
+    margin-top: 100px;
+
+}
+
+.pho {
+    width: fit-content;
+    height: 40px;
+    margin-bottom: 0px;
+    display: inline-block;
+    margin-left: 65px;
+    margin-top: 100px;
+}
+
+.amal {
+    display: inline-block;
+    height: 40px;
+    margin-left: 60px;
+    margin-top: 100px;
+}
+
+#main-container-8 {
+    width: 100%;
+    height: 600px;
+
+    background-color: #080808;
+
+
+}
+
+.seat1 {
+    width: 340px;
+    height: 400px;
+    display: inline-block;
+    margin-top: 70px;
+    vertical-align: top;
+    margin-left: 45px;
+
+}
+
+.seat2 {
+    width: 210px;
+    height: 400px;
+
+    display: inline-block;
+    margin-top: 70px;
+    vertical-align: top;
+    margin-left: 35px;
+}
+
+.seat1-img {
+    margin-top: 10px;
+    margin-bottom: 26px;
+}
+
+.seat1-p {
+    line-height: 24px;
+    color: #c4c4c4;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+.seat1-iconss {
+    color: #f3eeee;
+    letter-spacing: 2PX;
+}
+
+.seat2-h4 {
+    font-size: 28px;
+
+    margin-top: 20px;
+    font-family: sans-serif, 'oswald';
+    color: #ffffff;
+}
+
+.seat2-ul {
+    color: #cccaca;
+    font-size: 15px;
+    font-family: verdana, sans-serif;
+    margin-top: 26px;
+
+}
+
+.seat1-h6 {
+    margin-top: 26px;
+}
+
+.seat1-h6 a {
+    font-size: 14px;
+    color: #c4c4c4;
+    font-family: verdana, sans-serif;
+    margin-bottom: 20px;
+    text-decoration: none;
+}
+
+.seat1-ul {
+    margin-top: 20px;
+    color: #31383f;
+    font-size: 16px;
+}
+
+.seat1 hr {
+    margin-top: 20px;
+    margin-bottom: 0px;
+    color: #7a7a7a;
+
+}
+
+.foot {
+    border-top: 1px solid #a9a9a9;
+    width: 80%;
+    height: 77px;
+    margin-left: 100px;
+    text-align: center;
+
+}
+
+.foot p {
+    margin-top: 50px;
+    color: #c4c4c4;
+}
+
+.foot a {
+    color: #f36100;
+    text-decoration: nonE;
+    font-size: 20px;
+}
+
+.foot i {
+    color: #f36100;
+}
